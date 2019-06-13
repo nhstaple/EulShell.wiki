@@ -4,7 +4,7 @@
 
 This object abstracts all the logic required to run a shell. Interface is subject to change. To see legacy versions click on their links at the bottom of the file.
 
-[**v0.0.0**](https://github.com/nhstaple/EulShell/releases/tag/v0.0.0)
+### [**v0.0.0**](https://github.com/nhstaple/EulShell/releases/tag/v0.0.0)
 
 ```cpp
 class Shell
