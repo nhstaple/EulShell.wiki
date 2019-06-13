@@ -1,1 +1,1 @@
-Welcome to the EulShell wiki!
+Welcome to the [EulShell](https://github.com/nhstaple/EulShell/wiki/EulShell) wiki!
