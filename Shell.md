@@ -1,6 +1,6 @@
 ### [library/Shell/Shell.cpp](https://github.com/nhstaple/EulShell/blob/develop/library/Shell/Shell.cpp)
 
-# Shell - The application interface for [`EulShell`](https://github.com/nhstaple/EulShell/wiki/EulShell).
+# Shell - The application interface for [`EulShell`](https://github.com/nhstaple/EulShell/wiki/EulShellClass).
 
 This object abstracts all the logic required to run a shell. Interface is subject to change. To see legacy versions click on their links at the bottom of the file.
 
